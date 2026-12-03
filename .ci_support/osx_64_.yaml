@@ -27,7 +27,7 @@ gdk_pixbuf:
 glib:
 - '2'
 libintl_devel:
-- '0.25'
+- '1'
 liblzma_devel:
 - '5'
 macos_machine:
