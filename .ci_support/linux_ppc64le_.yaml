@@ -30,6 +30,8 @@ gdk_pixbuf:
 - '2'
 glib:
 - '2'
+libcups:
+- '2.4'
 liblzma_devel:
 - '5'
 pango:
